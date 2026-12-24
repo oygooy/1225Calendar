@@ -1,8 +1,10 @@
 # 1225Calendar
 
-많이 쓰던 Desktop Calendar(DesktopCal)이 중국거라 찜찜해서 직접 만들었습니다.
-Windows 바탕화면에 띄워 두고 칸에 바로 일정을 적는 데스크탑 캘린더입니다.
-일정은 내 PC에만 저장됩니다.
+ 많이 쓰던 Desktop Calendar(DesktopCal)이 중국거라 찜찜해서 직접 만들었습니다.
+ Windows 바탕화면에 띄워 두고 칸에 바로 일정을 적는 데스크탑 캘린더입니다.
+ 일정은 내 PC에만 저장됩니다.
+
+[최신 버전 다운로드](https://github.com/oygooy/1225Calendar/releases/latest)
 
 ## 주요 기능
 
