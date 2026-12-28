@@ -8,7 +8,7 @@
 
   ⭐️ 무설치버전은 exe파일을 컴퓨터에서 지우지 마세요! ⭐️ 
 
-[최신 버전 다운로드](https://github.com/oygooy/1225Calendar/releases/latest)
+### [최신 버전 다운로드](https://github.com/oygooy/1225Calendar/releases/latest)
 
 ## 주요 기능
 
