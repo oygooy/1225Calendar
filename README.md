@@ -6,7 +6,7 @@
  Windows 바탕화면에 띄워 두고 칸에 바로 일정을 적는 데스크탑 캘린더입니다.
  일정은 내 PC에만 저장됩니다.
 
-  ⭐️ exe파일을 컴퓨터에서 지우지 마세요! ⭐️
+  ⭐️ 무설치버전은 exe파일을 컴퓨터에서 지우지 마세요! ⭐️ 
 
 [최신 버전 다운로드](https://github.com/oygooy/1225Calendar/releases/latest)
 
